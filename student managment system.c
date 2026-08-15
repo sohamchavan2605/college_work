@@ -295,4 +295,3 @@ int main() {
                 printf("\n  [!] Invalid choice. Try again.\n");
         }
     }
-}
